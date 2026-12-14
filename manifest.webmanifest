@@ -1,1 +1,27 @@
-{"name":"FISHNORD","short_name":"FISHNORD","start_url":"./","display":"standalone","background_color":"#071c2b","theme_color":"#071c2b","description":"Pohjoismainen kalastuksen apusovellus"}
+
+{
+  "name": "FISHNORD",
+  "short_name": "FISHNORD",
+  "id": "/FISHNORD/",
+  "start_url": "/FISHNORD/",
+  "scope": "/FISHNORD/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#071c2b",
+  "theme_color": "#071c2b",
+  "description": "Pohjoismainen kalastuksen apusovellus.",
+  "lang": "fi",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
