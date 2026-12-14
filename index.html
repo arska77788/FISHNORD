@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071c2b">
+  <meta name="description" content="FISHNORD – pohjoismainen kalastuksen apusovellus.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <title>FISHNORD</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+<header>
+  <div class="brand">🎣 FISH<span>NORD</span></div>
+  <div class="tagline">Find your waters. Catch your moment.</div>
+</header>
+<nav>
+  <button class="tab active" data-tab="home">Etusivu</button>
+  <button class="tab" data-tab="map">Kartta</button>
+  <button class="tab" data-tab="fish">Kalalajit</button>
+  <button class="tab" data-tab="lures">Uistimet</button>
+</nav>
+<main>
+  <section id="home" class="panel active">
+    <h1>Löydä seuraava kalapaikkasi</h1>
+    <p class="muted">Suomi · Ruotsi · Norja</p>
+    <div class="searchrow">
+      <input id="search" type="search" placeholder="Hae kalaa, paikkaa tai uistinta…" aria-label="Haku">
+      <button id="searchBtn">Hae</button>
+    </div>
+    <div id="searchResults" class="results"></div>
+    <div class="cards">
+      <button class="feature" data-open="map"><b>🗺️ Kartta</b><small>Avaa kartta ja tutki vesialueita</small></button>
+      <button class="feature" data-open="fish"><b>🐟 Kalalajit</b><small>Tutustu pohjoismaisiin kalalajeihin</small></button>
+      <button class="feature" data-open="lures"><b>🎯 Uistinsuositukset</b><small>Valitse kala ja katso vinkit</small></button>
+    </div>
+    <p class="notice">Huom: tämä on ensimmäinen testiversio. Kartta näyttää yleiskartan, ei vielä varmennettuja syvyysmittauksia tai kalapaikkatietoja.</p>
+  </section>
+
+  <section id="map" class="panel">
+    <h1>Vesikartta</h1>
+    <p class="muted">Siirry kartalla Suomen, Ruotsin ja Norjan vesille.</p>
+    <div id="mapView" role="application" aria-label="Kartta"></div>
+    <p class="notice">Karttapohja tarvitsee internetyhteyden. Syvyyskäyrät lisätään myöhemmin luotettavasta syvyysaineistosta.</p>
+  </section>
+
+  <section id="fish" class="panel">
+    <h1>Kalalajit</h1>
+    <input id="fishSearch" type="search" placeholder="Hae kalalajia…" aria-label="Hae kalalajia">
+    <div id="fishList" class="list"></div>
+  </section>
+
+  <section id="lures" class="panel">
+    <h1>Uistinsuositukset</h1>
+    <label for="species">Valitse kalalaji</label>
+    <select id="species">
+      <option value="hauki">Hauki</option><option value="ahven">Ahven</option>
+      <option value="kuha">Kuha</option><option value="taimen">Taimen</option>
+      <option value="lohi">Lohi</option><option value="turska">Turska</option>
+    </select>
+    <div id="lureAdvice" class="advice"></div>
+    <p class="notice">Vinkit ovat yleisiä suosituksia. Paikalliset säännöt, rauhoitusajat ja alamitat on aina tarkistettava.</p>
+  </section>
+</main>
+<footer>FISHNORD · Ensimmäinen testiversio</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
