@@ -1,1 +1,44 @@
-*{box-sizing:border-box}body{margin:0;background:#071c2b;color:#edf7fb;font-family:system-ui,-apple-system,Segoe UI,sans-serif}header{padding:22px 18px 16px;background:linear-gradient(135deg,#0b3045,#087e83)}.brand{font-size:28px;font-weight:900;letter-spacing:1px}.brand span{color:#65e6cf}.tagline{font-size:12px;color:#c5e8e7;margin-top:3px}nav{display:flex;gap:6px;overflow:auto;padding:10px;background:#0b2637;position:sticky;top:0;z-index:5}.tab,button{border:0;border-radius:12px;padding:11px 14px;background:#16445a;color:#fff;font-weight:700}.tab.active{background:#39c6aa;color:#05232b}main{padding:18px;max-width:900px;margin:auto}.panel{display:none}.panel.active{display:block}h1{font-size:25px;margin:8px 0}.muted,small{color:#a9c5d0}.searchrow{display:flex;gap:8px;margin:18px 0}.searchrow input{flex:1}input,select{width:100%;padding:13px;border:1px solid #28566a;border-radius:12px;background:#102e40;color:#fff;font-size:16px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px;margin-top:18px}.feature{text-align:left;min-height:100px;background:#10394c;border:1px solid #236078}.feature b,.feature small{display:block}.feature small{margin-top:8px;font-weight:400}.notice{font-size:12px;color:#a8c3ce;background:#102d3c;padding:12px;border-radius:10px;margin-top:18px;line-height:1.5}.results,.list{display:grid;gap:8px;margin-top:12px}.item,.advice{background:#103447;border:1px solid #23566a;border-radius:12px;padding:13px}.item strong{display:block}.item span{color:#b4ccd5;font-size:13px}#mapView{height:55vh;min-height:330px;border-radius:14px;overflow:hidden;margin-top:12px}.advice{margin-top:14px;line-height:1.6}label{display:block;margin:16px 0 7px}footer{text-align:center;color:#789aa8;padding:25px;font-size:12px}@media(min-width:700px){main{padding:28px}}
+*{box-sizing:border-box}
+body{margin:0;background:#071c2b;color:#edf7fb;font-family:system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:22px 18px 16px;background:linear-gradient(135deg,#0b3045,#087e83)}
+.brand{font-size:28px;font-weight:900;letter-spacing:1px}
+.brand span{color:#65e6cf}
+.tagline{font-size:12px;color:#c5e8e7;margin-top:3px}
+nav{display:flex;gap:6px;overflow-x:auto;padding:10px;background:#0b2637;position:sticky;top:0;z-index:1000}
+.tab,button{border:0;border-radius:12px;padding:11px 14px;background:#16445a;color:#fff;font-weight:700;cursor:pointer}
+.tab.active{background:#39c6aa;color:#05232b}
+main{padding:18px;max-width:1000px;margin:auto}
+.panel{display:none}
+.panel.active{display:block}
+h1{font-size:25px;margin:8px 0}
+.muted,small{color:#a9c5d0}
+.searchrow{display:flex;gap:8px;margin:18px 0}
+.searchrow input{flex:1;min-width:0}
+input,select{width:100%;padding:13px;border:1px solid #28566a;border-radius:12px;background:#102e40;color:#fff;font-size:16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px;margin-top:18px}
+.feature{text-align:left;min-height:100px;background:#10394c;border:1px solid #236078}
+.feature b,.feature small{display:block}
+.feature small{margin-top:8px;font-weight:400}
+.notice{font-size:12px;color:#a8c3ce;background:#102d3c;padding:12px;border-radius:10px;margin-top:18px;line-height:1.5}
+.results,.list{display:grid;gap:8px;margin-top:12px}
+.item,.advice{background:#103447;border:1px solid #23566a;border-radius:12px;padding:13px}
+.item strong{display:block}
+.item span{color:#b4ccd5;font-size:13px}
+#mapView{height:65vh;min-height:380px;max-height:750px;border-radius:16px;overflow:hidden;margin-top:14px;border:1px solid #286078;background:#102e40;z-index:1}
+.leaflet-container{font-family:system-ui,sans-serif;background:#102e40}
+.leaflet-control-zoom a{background:#10394c!important;color:#fff!important;border-color:#286078!important}
+.leaflet-control-layers{background:#10394c!important;color:#fff!important;border:1px solid #286078!important;border-radius:10px!important}
+.leaflet-control-layers label{margin:7px!important}
+.leaflet-control-attribution{font-size:9px!important}
+.advice{margin-top:14px;line-height:1.6}
+label{display:block;margin:16px 0 7px}
+footer{text-align:center;color:#789aa8;padding:25px;font-size:12px}
+button:active,.tab:active{transform:scale(.97)}
+@media(max-width:600px){
+ header{padding:18px 15px}
+ main{padding:13px}
+ #mapView{height:62vh;min-height:350px;border-radius:12px}
+ nav{gap:5px}
+ .tab{padding:10px 12px;font-size:13px;white-space:nowrap}
+}
+@media(min-width:700px){main{padding:28px}}
